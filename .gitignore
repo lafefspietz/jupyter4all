@@ -1,0 +1,11 @@
+# Jupyter Notebook temporary checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python cache & environment artifacts
+__pycache__/
+*.py[cod]
+
+# Windows thumbnail & folder metadata
+Thumbs.db
+Desktop.ini
