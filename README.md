@@ -1,10 +1,10 @@
-# [jupyter4all](https://github.com)
+# [jupyter4all](https://github.com/lafefspietz/jupyter4all)
 
 FLOSS Jupyter installation for enterprise Windows systems.
 
 The purpose of this project is to get every single person in your organization without exception to run Jupyter notebooks using only free software that can run on a typical Windows computer.
 
-Run the [.bat](https://wikipedia.org) to install Jupyter then run it again to run the notebook. By default, Jupyter opens in your Windows user home folder (`C:\Users\<username>`).
+Run the [.bat](https://en.wikipedia.org/wiki/Batch_file) to install Jupyter then run it again to run the notebook. By default, Jupyter opens in your Windows user home folder (`C:\Users\<username>`).
 
 To set a standard notebook directory, remove the `REM` in the line
 
