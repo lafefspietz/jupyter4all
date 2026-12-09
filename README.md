@@ -18,6 +18,10 @@ and change to correct folder.
 
 ```shell
 @echo off
+
+REM SPDX-License-Identifier: NIST-Software
+REM Licensed under the NIST Software License (see LICENSE file in repo root).
+
 SET "INSTALLER_NAME=Miniforge3-Windows-x86_64.exe"
 SET "DOWNLOAD_URL=https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Windows-x86_64.exe"
 SET "INSTALL_DIR=%LOCALAPPDATA%\Miniforge3"
